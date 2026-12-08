@@ -1,4 +1,4 @@
-const CACHE='lifetimothy-05';
+const CACHE='lifetimothy-06';
 const ROOT=new URL('./',self.location.href);
 const SHELL=new URL('index.html',ROOT).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(['index.html','manifest.json','icon.png'].map(p=>new Request(new URL(p,ROOT),{cache:'reload'})));await self.skipWaiting()})()));
